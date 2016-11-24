@@ -158,7 +158,7 @@ TCP会话通过三次握手来初始化。三次握手的目标是使数据段�
 
 #### TCP释放连接的四次握手过程
 
-![](https://github.com/wenhao90/Socket/blob/master/images/10.jpg)
+![](https://github.com/wenhao90/Socket/blob/master/images/10.png)
 
 其实有个问题，为什么连接的时候是三次握手，关闭的时候却是四次握手？
 
